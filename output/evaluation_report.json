@@ -1,0 +1,68 @@
+{
+  "accuracy": 0.8267,
+  "precision_per_class": {
+    "정상(0)": 0.8458,
+    "의심(1)": 0.6545,
+    "고위험(2)": 1.0
+  },
+  "recall_per_class": {
+    "정상(0)": 1.0,
+    "의심(1)": 0.5217,
+    "고위험(2)": 0.62
+  },
+  "f1_per_class": {
+    "정상(0)": 0.9165,
+    "의심(1)": 0.5806,
+    "고위험(2)": 0.7654
+  },
+  "confusion_matrix": [
+    [
+      181,
+      0,
+      0
+    ],
+    [
+      33,
+      36,
+      0
+    ],
+    [
+      0,
+      19,
+      31
+    ]
+  ],
+  "class_report_text": "              precision    recall  f1-score   support\n\n       정상(0)       0.85      1.00      0.92       181\n       의심(1)       0.65      0.52      0.58        69\n      고위험(2)       1.00      0.62      0.77        50\n\n    accuracy                           0.83       300\n   macro avg       0.83      0.71      0.75       300\nweighted avg       0.83      0.83      0.81       300\n",
+  "false_positive_count": 0,
+  "false_negative_count": 33,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 0.2773,
+  "fp_examples": [],
+  "fn_examples": [
+    {
+      "post_id": "POST_0206",
+      "text_clean": "아시는 분만 연락 주세요 @@anon_777 확인",
+      "final_score": 15.0
+    },
+    {
+      "post_id": "POST_0110",
+      "text_clean": "구하시는 분 계세요 있어요 t.me/order_k",
+      "final_score": 15.0
+    },
+    {
+      "post_id": "POST_0230",
+      "text_clean": "구하시는 분 계세요 있어요 t.me/order_k",
+      "final_score": 15.0
+    },
+    {
+      "post_id": "POST_0128",
+      "text_clean": "문의 주시면 안내해드립니다 @@info_kr",
+      "final_score": 15.0
+    },
+    {
+      "post_id": "POST_0151",
+      "text_clean": "연락처 공유 좀 부탁드립니다 @@market_kr",
+      "final_score": 15.0
+    }
+  ]
+}
